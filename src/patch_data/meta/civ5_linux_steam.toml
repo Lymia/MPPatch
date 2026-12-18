@@ -34,7 +34,7 @@ enable_feature = ["Multiplayer"]
 [packages.luajit]
 depends = ["core"]
 write_file = [
-  { from = "natives_linux/libluajit_linux.so", to = "mppatch_luajit.so" },
+  { from = "natives_linux/libluajit.so", to = "mppatch_luajit.so" },
 ]
 enable_feature = ["LuaJit"]
 
